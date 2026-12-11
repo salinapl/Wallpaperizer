@@ -1,12 +1,27 @@
 {
     "name": "salinapl/wallpaperizer",
     "description": "A Simple tool for creating icon grid aligned wallpapers.",
-    "version": "5.1.1-p1",
     "license": "MIT",
+    "version": "6.0.2",
+    "extra": {
+        "kirby": {
+            "compatible": "^5.0 || ^6.0"
+        }
+    },
     "authors": [
         {
             "name": "Salina Public Library",
-            "email": "tech.lib@salinapublic.org"
+            "email": "tech.lib@salinapublic.org",
+            "homepage": "https://github.com/salinapl/Wallpaperizer"
         }
-    ]
+    ],
+    "require": {
+        "getkirby/composer-installer": "^1.1"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "getkirby/composer-installer": true
+        }
+    }
 }
